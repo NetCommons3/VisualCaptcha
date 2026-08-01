@@ -10,7 +10,7 @@
   ],
   "license": "NetCommons License",
   "dependencies": {
-    "visualcaptcha.jquery": "NetCommons3/visualcaptcha.jquery#>=0.0.8"
+    "visualcaptcha.jquery": "NetCommons3/visualcaptcha.jquery#>=0.0.9"
   }
 }
 
